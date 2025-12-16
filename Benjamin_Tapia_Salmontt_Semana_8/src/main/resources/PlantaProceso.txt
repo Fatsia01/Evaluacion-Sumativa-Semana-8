@@ -1,0 +1,5 @@
+Salmontt;Puerto Montt;20000
+Salamanca;Frutillar;15000
+Salmonica;Llanquihue;19500
+Salmoncello;Calbuco;17800
+Salmuca;Puerto Varas;18000
